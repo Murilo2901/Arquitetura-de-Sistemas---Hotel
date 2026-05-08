@@ -69,8 +69,8 @@ public class Main {
         }
 
         System.out.println("\nEscolha o tipo de quarto:");
-        System.out.println(" 1 - Standard       (R$ 150,00/dia)");
-        System.out.println(" 2 - Deluxe          (R$ 280,00/dia)");
+        System.out.println(" 1 - Padrão       (R$ 150,00/dia)");
+        System.out.println(" 2 - Luxo          (R$ 280,00/dia)");
         System.out.println(" 3 - Suite Presidential (R$ 500,00/dia)");
         System.out.println(" 4 - Chalé           (R$ 350,00/dia)");
         System.out.print("Tipo: ");
@@ -80,8 +80,8 @@ public class Main {
             int tipo = Integer.parseInt(scanner.nextLine().trim());
             // Strategy em ação: escolha da estratégia em tempo de execução
             estrategia = switch (tipo) {
-                case 1 -> new QuartoStandardStrategy();
-                case 2 -> new QuartoDeluxeStrategy();
+                case 1 -> new QuartoPadraoStrategy();
+                case 2 -> new QuartoLuxoStrategy();
                 case 3 -> new QuartoSuiteStrategy();
                 case 4 -> new QuartoChaleStrategy();
                 default -> {

@@ -2,9 +2,9 @@ package br.com.hotel.infra.strategy;
 
 import br.com.hotel.domain.IQuartoStrategy;
 
-public class QuartoDeluxeStrategy implements IQuartoStrategy {
+public class QuartoLuxoStrategy implements IQuartoStrategy {
     @Override
-    public String getNomeQuarto() { return "Deluxe"; }
+    public String getNomeQuarto() { return "Luxo"; }
 
     @Override
     public double calcularValor(int dias) {
